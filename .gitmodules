@@ -22,3 +22,7 @@
 [submodule "custom_addons/pricelist_cascade"]
 	path = custom_addons/pricelist_cascade
 	url = git@github.com:businessinsights-mx/pricelist_cascade.git
+[submodule "custom_addons/addendas_bolero"]
+	path = custom_addons/addendas_bolero
+	url = git@github.com:businessinsights-mx/addenda_mx.git
+	branch = addendas_bolero
